@@ -1,3 +1,5 @@
+
+
 Ooh, ooh. Got my playground login. Bye for now, gonna be busy playing. Contributions welcome.
 
 > Mojo🔥: so awesome it wears sunglasses to protect you.
@@ -25,7 +27,7 @@ And, thanks.
 
 ## Unofficial links
 
-- [FAQ](/faq.md)
+- [FAQ](/faq.md) (many Discord links require login)
 
 ## Articles
 
